@@ -576,4 +576,21 @@ footer a:hover {
         font-size: 18px;
     }
 
+.mensagem-sucesso {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 600;
+    animation: aparecer 0.4s ease;
+}
+
+.mensagem-sucesso[hidden] {
+    display: none;
+}
+
 }
