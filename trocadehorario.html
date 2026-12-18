@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -6,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Troca de Horários - Hora IFMA</title>
-
+    <link rel="icon" type="image/png" href="horaIF.icon2.png">
     <link rel="stylesheet" href="trocadehorario.css">
 </head>
 
@@ -49,7 +50,6 @@
 
                     <select id="horarioAtual" required>
                         <option value="">Selecione o horário</option>
-
                         <option value="7:10 - 8:00">7:10 - 8:00</option>
                         <option value="8:00 - 8:50">8:00 - 8:50</option>
                         <option value="8:50 - 9:40">8:50 - 9:40</option>
@@ -98,7 +98,6 @@
 
                     <select id="novoHorario" required>
                         <option value="">Selecione o novo horário</option>
-
                         <option value="7:10 - 8:00">7:10 - 8:00</option>
                         <option value="8:00 - 8:50">8:00 - 8:50</option>
                         <option value="8:50 - 9:40">8:50 - 9:40</option>
@@ -128,9 +127,7 @@
                 </div>
 
                 <div class="campo">
-                    <label for="observacao">
-                        Observação
-                    </label>
+                    <label for="observacao">Observação</label>
 
                     <textarea
                         id="observacao"
@@ -139,8 +136,17 @@
                     ></textarea>
                 </div>
 
-                <div class="botoes">
+                <div
+                    id="mensagemSucesso"
+                    class="mensagem-sucesso"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                >
+                    Troca solicitada com sucesso!
+                </div>
 
+                <div class="botoes">
                     <button type="submit">
                         Solicitar Troca
                     </button>
@@ -148,7 +154,6 @@
                     <button type="reset">
                         Limpar
                     </button>
-
                 </div>
 
             </form>
@@ -160,7 +165,6 @@
             <h2>Minhas Solicitações</h2>
 
             <table>
-
                 <thead>
                     <tr>
                         <th>Disciplina</th>
@@ -173,7 +177,6 @@
 
                 <tbody id="tabelaSolicitacoes">
                 </tbody>
-
             </table>
 
         </section>
@@ -186,8 +189,7 @@
         </p>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script src="trocadehorario.js"></script>
 
 </body>
-
 </html>
